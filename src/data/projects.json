@@ -43,5 +43,9 @@
   {
     "link":"https://app.legionsafe.com",
     "imgUrl":"/assets/projects/legion.png"
+  },
+  {
+    "link":"https://smartclub.smartcell.ca",
+    "imgUrl":"/assets/projects/smartclub.png"
   }
 ]
